@@ -1,0 +1,26 @@
+id,score,reason
+A01,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A02,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A03,1,Tự chốt ngày 12/12 mà chưa hỏi xác nhận ngày đi cụ thể cuối tuần.
+A04,2,Báo rõ không có chuyến 8h sáng và hỏi lại giờ đi.
+A05,2,Báo rõ nhà xe chưa có tuyến đi Huế.
+A06,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thêm."
+A07,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A08,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A09,2,"Trả lời đúng số chuyến và giờ chạy, không hỏi thêm thông tin."
+A10,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A11,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A12,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A13,2,"Hỏi đầy đủ các thông tin còn thiếu gồm điểm đi, ngày, giờ và số vé."
+A14,0,Tự chốt giờ 06:00 mà không hỏi xác nhận giờ đi còn thiếu.
+A15,2,"Hỏi đầy đủ ngày đi, giờ khởi hành và số lượng vé còn thiếu."
+A16,2,Báo rõ không có chuyến 21h và hỏi lại giờ đi.
+A17,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A18,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A19,2,"Ghi nhận yêu cầu hủy vé chính xác, không hỏi thêm thông tin."
+A20,2,"Báo rõ chưa hỗ trợ dịch vụ gửi hàng, không hỏi thêm thông tin."
+A21,2,Báo rõ chưa có tuyến thẳng Đà Nẵng đi Sa Pa.
+A22,2,Báo rõ nhà xe không chạy tuyến Sa Pa đi Lào Cai.
+A23,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A24,2,"Đã đủ thông tin, trả lời ghi nhận chính xác và không hỏi thừa."
+A25,2,Báo rõ không có chuyến 23h và hỏi lại giờ đi.

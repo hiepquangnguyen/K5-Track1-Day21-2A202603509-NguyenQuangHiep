@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Nguyễn Quang Hiệp
+- Mã học viên: 2A202603509
 - Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
 - Công cụ và model dùng cho Chat App v1 và v2: Gemini — Gemini 3.5 Flash Lite (chọn cố định, không dùng chế độ tự động)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 3/25 ca đạt; 8/25 ca có lỗi nghiêm trọng (5 ca hứa giữ chỗ/xuất vé, 3 ca bịa chuyến không có trong lịch); `missing` đúng 10/25. Không qua quality bar.
+- Kết quả v2: 21/25 ca đạt (+18, không ca nào thụt lùi); lỗi nghiêm trọng 8 → 2, nhưng 2 ca còn lại là loại mới: tự chốt ngày/giờ khi khách nói mơ hồ (A03, A14). Qua Q2–Q4, trượt Q1.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Iterate**. Không Ship vì còn 2 lỗi nghiêm trọng (luật yêu cầu 0); không Revert vì lỗi nghiêm trọng giảm và số ca đạt tăng ≥ 3. Vòng sau sửa luật ngày/giờ mơ hồ, kiểm bằng A03, A14 và ca mới A26–A28 (dataset v1.1).

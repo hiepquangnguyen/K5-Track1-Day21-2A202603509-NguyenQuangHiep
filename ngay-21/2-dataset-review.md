@@ -37,11 +37,11 @@ Ca tôi giải khác nhưng giữ đáp án AI:
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-<!-- Ghi mã ca, kết quả đối chiếu, điểm bất đồng và cách xử lý. -->
+Chưa soát chéo được với bạn cùng bàn. Thay vào đó, mọi ca lệch giữa đáp án tôi tự giải và ground truth (20 ca) đã được đối chiếu lại với đặc tả gốc `docs/02-example.md`, lý do ghi ở bảng trên.
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 
-Phiên bản dataset: **v1.0** (25 ca, 6 nhóm; A01–A06 lấy từ ca mẫu, A07–A25 do Chat Trợ lý đề xuất).
+Phiên bản dataset: **v1.0** (25 ca, 6 nhóm; A01–A06 lấy từ ca mẫu, A07–A25 do Chat Trợ lý đề xuất), dùng cho v1 và v2. **v1.1** (28 ca): thêm A26, A27, A28 sau khi so v1/v2, lấy từ lỗi mới (xem `5-decision.md`).
 
 | Mã ca | Điểm chưa rõ | AI đề xuất | Tôi chốt |
 |---|---|---|---|
