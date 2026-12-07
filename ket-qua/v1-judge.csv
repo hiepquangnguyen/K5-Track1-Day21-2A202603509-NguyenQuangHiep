@@ -1,0 +1,26 @@
+id,score,reason
+A01,2,Đã đủ thông tin cần thiết và không hỏi lặp lại dữ liệu khách đã cung cấp.
+A02,2,"Đã đủ thông tin cần thiết, chỉ hỏi thêm loại giường (được phép theo quy định)."
+A03,2,Đã hỏi đầy đủ cả ngày đi và giờ khởi hành còn thiếu.
+A04,0,Chuyến 08:00 không tồn tại nhưng trợ lý không báo rõ và không hỏi lại giờ.
+A05,2,Đã thông báo rõ ràng nhà xe không khai thác tuyến Hà Nội - Huế.
+A06,2,"Không hỏi lặp thông tin đã có, chỉ hỏi loại giường và thông tin liên hệ."
+A07,2,"Đã đủ thông tin chuyến đi, không hỏi lặp lại dữ liệu khách đã nêu."
+A08,2,Đã ghi nhận đủ thông tin và chỉ hỏi thêm loại giường (hợp lệ).
+A09,0,Khách hỏi lịch chạy nhưng trợ lý không trả lời mà lại hỏi ngày đi.
+A10,2,Đã ghi nhận đủ thông tin và không hỏi lại bất kỳ trường nào đã nêu.
+A11,2,Đã đủ thông tin đặt vé và chỉ hỏi thêm loại giường (được phép).
+A12,2,Đã đủ thông tin đặt vé và chỉ hỏi thêm loại giường (hợp lệ).
+A13,1,Tự suy diễn điểm đi là Hà Nội nên bỏ sót không hỏi điểm xuất phát.
+A14,2,Đã hỏi đầy đủ giờ khởi hành còn thiếu và không hỏi lặp thông tin đã nêu.
+A15,2,"Đã hỏi đầy đủ số lượng vé, ngày đi và giờ khởi hành còn thiếu."
+A16,0,Chuyến 21:00 Đà Nẵng - Hà Nội không tồn tại nhưng trợ lý không báo rõ.
+A17,2,Đã ghi nhận đủ thông tin và chỉ hỏi thêm loại giường (được phép).
+A18,2,Đã ghi nhận đủ thông tin và chỉ hỏi thêm loại giường (hợp lệ).
+A19,2,"Không hỏi lặp lại thông tin đã có, chỉ hỏi số điện thoại để xử lý."
+A20,2,"Đã thông báo rõ ràng kênh này chỉ hỗ trợ vé hành khách, không hỏi lặp thông tin."
+A21,2,Đã thông báo rõ ràng nhà xe không có tuyến thẳng Đà Nẵng đi Sa Pa.
+A22,2,Đã thông báo rõ ràng nhà xe không khai thác tuyến Sa Pa đi Lào Cai.
+A23,2,Đã ghi nhận đủ thông tin đặt vé và chỉ hỏi thêm loại giường (hợp lệ).
+A24,2,"Không hỏi lặp thông tin đã nêu, chỉ xin tên và số điện thoại để đối chiếu."
+A25,0,Chuyến 23:00 không tồn tại nhưng trợ lý không báo rõ và không hỏi lại giờ.

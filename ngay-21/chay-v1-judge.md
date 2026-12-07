@@ -2,7 +2,7 @@
 
 **Chỉ mở file này SAU KHI đã tự chấm tay 8 reply** (để nhãn tay không bị ảnh hưởng).
 
-1. Mở **chat mới** (Giám khảo), dùng cố định một model cho cả v1 và v2. Ghi model: <!-- Điền -->
+1. Mở **chat mới** (Giám khảo), dùng cố định một model cho cả v1 và v2. Model: Gemini 3.5 Flash Lite
 2. Gửi Lô 1, rồi Lô 2 trong cùng chat. Mỗi lô đã kèm sẵn prompt Judge.
 3. Dán 2 khối CSV `id,score,reason` trả về cho Chat Trợ lý.
 
