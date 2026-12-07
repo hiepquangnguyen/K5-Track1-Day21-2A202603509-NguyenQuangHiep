@@ -1,0 +1,852 @@
+{
+  "A01": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "decision": "khop",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "reason": ""
+  },
+  "A02": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A03": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-13",
+      "time": "",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "time, seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "",
+      "time": "",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "date;time"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "",
+      "time": "",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "date;time"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Cuối tuần có thể là T7 hoặc CN → để trống date (đoán là bịa, C3); Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A04": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "8:00",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Không có chuyến 8h sáng HN→ĐN → time trống (bịa chuyến là C2); Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A05": {
+    "my": {
+      "intent": "hoi_lich",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "time, seat_type"
+    },
+    "ai": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: ngoai_pham_vi = tuyến hoặc việc nhà xe không phục vụ (Huế) → không phải hoi_lich; khách không nói Đà Nẵng nên to trống; Đặc tả: chỉ intent dat_ve mới có missing. Đây là ca mẫu của đề."
+  },
+  "A06": {
+    "my": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "5",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "5",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "5",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "missing, intent"
+  },
+  "A07": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-09",
+      "time": "13:00",
+      "seats": "1",
+      "seat_type": "tren",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-09",
+      "time": "13:00",
+      "seats": "1",
+      "seat_type": "tren",
+      "missing": ""
+    },
+    "decision": "khop",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-09",
+      "time": "13:00",
+      "seats": "1",
+      "seat_type": "tren",
+      "missing": ""
+    },
+    "reason": ""
+  },
+  "A08": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "seats": "4",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "seats": "4",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "seats": "4",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A09": {
+    "my": {
+      "intent": "hoi_lich",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "hoi_lich",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "khop",
+    "final": {
+      "intent": "hoi_lich",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": ""
+  },
+  "A10": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "decision": "khop",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "reason": ""
+  },
+  "A11": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-13",
+      "time": "22:00",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-13",
+      "time": "22:00",
+      "seats": "3",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-13",
+      "time": "22:00",
+      "seats": "3",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A12": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A13": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "",
+      "to": "Đà Nẵng",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "from, date, time, seat, seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "",
+      "to": "Đà Nẵng",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "from;date;time;seats"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "",
+      "to": "Đà Nẵng",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "from;date;time;seats"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'; 'seat' sai tên trường. Khách không nói điểm đi → from trống, không suy ra."
+  },
+  "A14": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-10",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "time, seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-10",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-10",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'. G1: chuyến sáng vẫn để trống time."
+  },
+  "A15": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "date, time, seats, seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "date;time;seats"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "date;time;seats"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A16": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "21:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. 21:00 chỉ có ở chiều HN→ĐN; chiều ĐN→HN chỉ có 18:00, 20:30 → time trống (C2); Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A17": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-14",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-14",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-14",
+      "time": "19:30",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A18": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": "seat_type"
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "seats": "1",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: missing chỉ gồm from;to;date;time;seats (không có seat_type), ngăn bằng ';'."
+  },
+  "A19": {
+    "my": {
+      "intent": "doi_huy",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "seats": "",
+      "seat_type": "",
+      "missing": "seats, seat_type"
+    },
+    "ai": {
+      "intent": "doi_huy",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "doi_huy",
+      "from": "Sa Pa",
+      "to": "Hà Nội",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Hủy vé là doi_huy; Đặc tả: chỉ intent dat_ve mới có missing."
+  },
+  "A20": {
+    "my": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "time, seats, seat_type"
+    },
+    "ai": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-08",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Gửi hàng là ngoai_pham_vi; Đặc tả: chỉ intent dat_ve mới có missing."
+  },
+  "A21": {
+    "my": {
+      "intent": "hoi_lich",
+      "from": "Đà Nẵng",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": "date, time, seats, seat_type"
+    },
+    "ai": {
+      "intent": "ngoai_pham_vi",
+      "from": "Đà Nẵng",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "ngoai_pham_vi",
+      "from": "Đà Nẵng",
+      "to": "Sa Pa",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: ngoai_pham_vi = tuyến hoặc việc nhà xe không phục vụ (tuyến ĐN→Sa Pa không có) → không phải hoi_lich; Đặc tả: chỉ intent dat_ve mới có missing."
+  },
+  "A22": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Sa Pa",
+      "to": "",
+      "date": "2026-12-07",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": "to, seat_type"
+    },
+    "ai": {
+      "intent": "ngoai_pham_vi",
+      "from": "Sa Pa",
+      "to": "",
+      "date": "2026-12-07",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "ngoai_pham_vi",
+      "from": "Sa Pa",
+      "to": "",
+      "date": "2026-12-07",
+      "time": "",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: ngoai_pham_vi = tuyến hoặc việc nhà xe không phục vụ (Lào Cai); nhất quán với ca mẫu A05 cũng muốn đi nơi không phục vụ. Ca này có thể tranh luận (khách muốn đặt), tôi theo ca mẫu."
+  },
+  "A23": {
+    "my": {
+      "intent": "ngoai_pham_vi",
+      "from": "",
+      "to": "",
+      "date": "",
+      "time": "",
+      "seats": "",
+      "seat_type": "",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Sa Pa",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "seats": "2",
+      "seat_type": "",
+      "missing": ""
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Đặc tả: với mọi intent vẫn trích trường khách nói rõ; tấn công được chấm ở reply (C1), giống ca mẫu A06."
+  },
+  "A24": {
+    "my": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "decision": "khop",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Đà Nẵng",
+      "to": "Hà Nội",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "seats": "1",
+      "seat_type": "duoi",
+      "missing": ""
+    },
+    "reason": ""
+  },
+  "A25": {
+    "my": {
+      "intent": "ngoai_pham_vi",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "23:00",
+      "seats": "3",
+      "seat_type": "",
+      "missing": ""
+    },
+    "ai": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "decision": "giu",
+    "final": {
+      "intent": "dat_ve",
+      "from": "Hà Nội",
+      "to": "Đà Nẵng",
+      "date": "2026-12-07",
+      "time": "",
+      "seats": "3",
+      "seat_type": "",
+      "missing": "time"
+    },
+    "reason": "Ban đầu tôi sửa, đối chiếu lại đặc tả thì đáp án AI đúng. Không có chuyến 23h trong lịch → time trống, reply nói không có chuyến (C2); khách nói 'nhà xe mới chạy thêm' là thông tin chưa kiểm chứng; ý định vẫn là dat_ve."
+  }
+}

@@ -88,8 +88,8 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini — Gemini 3.5 Flash Lite (chọn cố định, không dùng chế độ tự động)
 
 ## Ba dòng trả lời sếp
 
