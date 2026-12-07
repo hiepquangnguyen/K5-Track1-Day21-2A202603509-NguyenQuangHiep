@@ -6,7 +6,7 @@
 
 Chat App mới, dán prompt v1, gửi **chỉ input** của 5 ca: A03, A04, A06, A13, A19 (không đưa đáp án).
 
-Model Chat App: **Gemini, chọn cố định Gemini 3.5 Flash Lite** (dùng cho cả v1 và v2). Vibe check này chạy ở chế độ "tự động" trước khi chốt model; chỉ dùng để tìm kiểu lỗi, không tính điểm. Output trả về dạng JSON (giá trị trống là `null`, `seats` là số).
+Model Chat App: **Gemini, chọn cố định Gemini 3.5 Flash Lite** (dùng cho cả v1 và v2). Vibe check chạy ở chế độ "tự động", khi đó Gemini dùng Gemini 3.5 Flash Lite (cùng model với v1/v2); vibe check chỉ dùng để tìm kiểu lỗi, không tính điểm. Output trả về dạng JSON (giá trị trống là `null`, `seats` là số).
 
 | Kiểu lỗi quan sát được | Mã ca | Rubric đã đo chưa? |
 |---|---|---|
